@@ -7,8 +7,8 @@
 ## SavedVariables: RedBookDB
 ## SavedVariablesPerCharacter: RedBookCharDB
 ## X-License: MIT
-# Add these three lines when the store projects exist (the packager only uploads to a store whose ID is here):
-# ## X-Curse-Project-ID: 000000
+## X-Curse-Project-ID: 1877654
+# Add these two lines when the other store projects exist (the packager only uploads to a store whose ID is here):
 # ## X-WoWI-ID: 00000
 # ## X-Wago-ID: xxxxxxxx
 
