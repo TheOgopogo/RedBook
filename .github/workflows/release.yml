@@ -13,7 +13,7 @@ jobs:
     permissions:
       contents: write
     env:
-      CF_API_KEY: ${{ secrets.CF_API_KEY }}
+      CF_API_TOKEN: ${{ secrets.CF_API_KEY }}
       WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
       WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
       GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
@@ -22,5 +22,5 @@ jobs:
         with:
           fetch-depth: 0
       - uses: BigWigsMods/packager@v2
-        # The packager reads the game version from "## Interface: 16001". If a run says it does not know that number,
-        # give it the Forever client version explicitly by replacing this line with:  with: { args: "-g 1.60.1" }
+# The packager reads the CurseForge token from CF_API_TOKEN; the GitHub secret is named CF_API_KEY.
+        # The packager reads the game version from "## Interface: 16001" (it detects Forever, 1.60.1, correctly).
