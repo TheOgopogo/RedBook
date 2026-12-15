@@ -1,0 +1,14 @@
+package-as: RedBook
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+# Kept in the repository for developers, left out of the package players download.
+ignore:
+  - RedBook_AI_Handoff.md
+  - README.md
+  - LICENSE
+  - dev
+  - .github
+  - .gitignore

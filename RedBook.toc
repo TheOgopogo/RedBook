@@ -1,0 +1,51 @@
+## Interface: 16001
+## Title: |cffd9383aThe Red Book|r - Guild Chronicle, Folders & DKP
+## Notes: Live-synced guild journal, chat, bank, raid tools, DKP, crafters & polls.
+## Author: TheOgopogo & Kira
+## Version: 11.2.0
+## X-Build: 63
+## SavedVariables: RedBookDB
+## SavedVariablesPerCharacter: RedBookCharDB
+## X-License: MIT
+# Add these three lines when the store projects exist (the packager only uploads to a store whose ID is here):
+# ## X-Curse-Project-ID: 000000
+# ## X-WoWI-ID: 00000
+# ## X-Wago-ID: xxxxxxxx
+
+RedBook_Core.lua
+RedBook_UI.lua
+RedBook_Forms.lua
+RedBook_Pages.lua
+RedBook_Treasure.lua
+RedBook_Auction.lua
+RedBook_Ledger.lua
+RedBook_Dungeon.lua
+RedBook_Crafters.lua
+RedBook_Polls.lua
+RedBook_Chat.lua
+RedBook_ChatWindow.lua
+RedBook_Addons.lua
+RedBook_Bank.lua
+RedBook_Giving.lua
+RedBook_GivingUI.lua
+RedBook_Standing.lua
+RedBook_StandingUI.lua
+RedBook_Recruit.lua
+RedBook_RecruitUI.lua
+RedBook_Leaderboard.lua
+RedBook_LeaderboardUI.lua
+RedBook_LevelUp.lua
+RedBook_Raid.lua
+RedBook_Members.lua
+RedBook_Guild.lua
+RedBook_Troops.lua
+RedBook_RaidSetup.lua
+RedBook_Events.lua
+RedBook_Tour.lua
+RedBook_Settings.lua
+RedBook_Tutorial.lua
+RedBook_Diag.lua
+RedBook_PvP.lua
+RedBook_Vortex.lua
+RedBook_Extras.lua
+RedBook_Portrait.lua

@@ -1,0 +1,19 @@
+# Release zips and test builds (the release workflow builds its own)
+*.zip
+
+# Videos, old notes, source art and editor files
+Video Tests/
+_old_docs/
+*.mp4
+RedBook_Banner.jpg
+RedBook_Logo.png
+*.code-workspace
+
+# Never publish: an ancient script that overwrites the UI, Pages and Events files with an old version
+Update_RedBook.ps1
+
+# Python and secrets
+__pycache__/
+*.pyc
+.env
+*.token

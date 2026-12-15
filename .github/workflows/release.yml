@@ -1,0 +1,26 @@
+name: Release
+
+# Push a version tag (for example v11.2.0-b64) and this builds the player package and uploads it to every store
+# whose project ID is in RedBook.toc and whose token is set under Settings > Secrets and variables > Actions.
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      CF_API_KEY: ${{ secrets.CF_API_KEY }}
+      WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
+      WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
+      GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: BigWigsMods/packager@v2
+        # The packager reads the game version from "## Interface: 16001". If a run says it does not know that number,
+        # give it the Forever client version explicitly by replacing this line with:  with: { args: "-g 1.60.1" }
